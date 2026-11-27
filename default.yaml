@@ -1,0 +1,5 @@
+allowed_paths:
+  - "src/**"
+  - "tests/**"
+allow_new_dependencies: false
+allow_ci_changes: false

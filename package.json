@@ -1,0 +1,32 @@
+{
+  "name": "dsh-scope-guard",
+  "version": "0.1.0",
+  "description": "Check coding-agent writes and dependency-install commands against project scope before DeepSeek Harness dispatches them.",
+  "type": "module",
+  "main": "./index.js",
+  "bin": {
+    "dsh-scope-guard": "./init.js"
+  },
+  "engines": {
+    "node": ">=24.22.3",
+    "dsh": "0.2.3-alpha.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-fs-patch": "0.2.3-alpha.2",
+    "@lezer/python": "1.1.18",
+    "@lezer/javascript": "1.5.4",
+    "yaml": "2.8.1"
+  }
+}
